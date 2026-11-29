@@ -571,7 +571,7 @@ Cities ranked first & {" & ".join(win_cells)} \\
 \footnotesize
 Bold indicates the lowest sMAPE in each row. Confidence intervals resample whole
 rolling-origin windows, each with its 12 horizons, with replacement ({boot_b} replicates,
-percentile method), the same resampling unit and draw as the pre-registered criterion.
+percentile method), the same resampling unit and draw as the pre-specified criterion.
 Resampling the {n_pred_tex} predictions individually would treat overlapping windows as
 independent and give intervals several times too narrow. TimesFM was applied zero-shot,
 with no city-specific training.
@@ -864,7 +864,7 @@ def table8(boot: pd.DataFrame, verdicts: dict, crit: dict) -> tuple[str, dict]:
 \footnotesize
 \setlength{{\tabcolsep}}{{4pt}}
 \caption{{Best model in each city against the seasonal naive baseline, under the
-pre-registered decision rule.}}
+pre-specified decision rule.}}
 \label{{tab:baseline}}
 \begin{{tabular}}{{llrrrrrcc}}
 \toprule
@@ -943,7 +943,7 @@ Relative MAE is the MAE of the model divided by the MAE of the seasonal naive fo
 over the same folds and horizons; below 1 means lower error than the baseline. The
 log-scale models were fitted on $\log(1+y)$ and back-transformed. This analysis was added
 on 4 October 2026, after the main results had been seen, and is exploratory. No model
-satisfies the pre-registered rule for beating the baseline in any city
+satisfies the pre-specified rule for beating the baseline in any city
 ({ex['cities_where_any_model_beats_baseline']} of {len(order)}).
 \end{{minipage}}
 \end{{table}}
@@ -1044,7 +1044,7 @@ Global models were fitted on all eight cities jointly with per-series standardis
 the city identity entered as an indicator. Comparing a global model of one estimator with
 a per-city model of another would confound pooling with the choice of learner, so every
 comparison is within an estimator. An asterisk marks the pairs that satisfy the same
-pre-registered decision rule applied to the baseline comparison, which is defined in the
+pre-specified decision rule applied to the baseline comparison, which is defined in the
 Methods. Pooling helped in {ajuda} of the
 {total} city-estimator pairs and harmed in {atrapalha}; in the remaining
 {total - ajuda - atrapalha} the test did not distinguish the two forms. No global model
@@ -1125,7 +1125,7 @@ def fig10_baseline(boot: pd.DataFrame, verdicts: dict, crit: dict) -> None:
     fig.legend(handles=handles, loc="lower center", ncol=4, fontsize=6.6,
                handletextpad=0.3, columnspacing=1.3, borderaxespad=0.2)
     fig.suptitle(
-        "Point estimates favour the models; the pre-registered test confirms none of them",
+        "Point estimates favour the models; the pre-specified test confirms none of them",
         fontweight="bold", y=0.998, fontsize=9.5,
     )
     fig.tight_layout(rect=(0, 0.085, 1, 0.94))

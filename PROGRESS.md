@@ -131,3 +131,19 @@ Para reenviar material ao grupo: `make paper PYTHON=.venv/bin/python` (ou `pytho
 - 29/11, 17:04 UTC, com o ok do Fabiano: e-mail ao Alexandre enviado da conta pessoal na conversa "Artigo da dengue: transferência do PLOS NTD para o PLOS ONE" (entregue), com o PDF de 29/11 e a carta da isenção (Fee Assistance, com data e assinatura em branco) em anexo. Pede o de acordo com a versão e a ordem de autoria, a carta assinada em PDF e o aval para tentar a isenção antes de trocar de revista (ele sugeriu o acordo Capes em 10/11), resposta até 04/12. Mensagem ao grupo (José e Wilson) rascunhada na conversa, NÃO enviada: sai pelo Fermes só depois do ok do Fabiano e de ler o grupo.
 - 29/11, 14:19 (BRT), com o ok do Fabiano e o código do Fermes: lido o grupo "Artigo pred dengue" (José "Ok!" e Wilson "Ok" em 09/11, para a versão de 24/10, sem mudança de conteúdo; nada sobre o artigo depois). Enviado ao grupo o aviso do que mudou desde 24/10 (correções do Alexandre, revisão de linguagem, abstract de 295 palavras sem Author summary, pre-specified, cover letter nova; dados e resultados iguais) com `DFP_manuscrito_revisao_coautores_2026-11-29.docx` (md5 7da42daa; a caixa inicial dele ainda lista as mudanças desde 14/10, não desde 24/10), pedindo novo ok até 04/12. Falta: respostas de José, Wilson e Alexandre, e a confirmação da extensão pela PLOS One.
 - Continua pendente da lista de 13/11: OK dos coautores (a carta afirma "all authors have approved it"), subir o PDF de 29/11, a Fig 10 e a carta no sistema, declarações, abstract estruturado ou parágrafo único, critério das 8 capitais, Zenodo.
+
+## Estado de 2026-12-12 (prorrogação confirmada)
+- O Fabiano conferiu na caixa da USP: o PLOS ONE **confirmou a prorrogação até 30/12/2026**. Esse é o prazo que vale agora.
+- O Alexandre ainda não respondeu o e-mail de 29/11. Em 11/12 ficou um rascunho de cobrança no mesmo fio, na conta pessoal do Fabiano, para ele revisar e enviar.
+- **Critério das 8 capitais** (pergunta do Alexandre), conferido em 12/12:
+  - A lista está igual desde o primeiro commit (7ceed7f, 04/03/2026), em `scripts/fetch_infodengue.py`, e o repositório não registra por que foi escolhida.
+  - No Censo 2022 (`ibge_populacao` do OmniSUS), as 8 capitais são as **7 mais populosas** (São Paulo, Rio, Brasília, Fortaleza, Salvador, Belo Horizonte, Manaus) **mais Recife, que é a 9ª**. Curitiba, a 8ª, e a região Sul ficaram de fora.
+  - O texto já diz que a amostra cobre 4 das 5 macrorregiões.
+  - Falta o Fabiano dizer o motivo real (por exemplo, baixa transmissão em Curitiba até 2023, ou representar o Nordeste). Sem isso, o Methods só pode descrever o conjunto, nunca afirmar uma intenção.
+- Para submeter até 30/12, na ordem:
+  1. Ok do Alexandre.
+  2. Frase sobre as 8 capitais no Methods.
+  3. Abstract estruturado ou parágrafo único.
+  4. Subir o PDF de 29/11, a Fig 10 e a cover letter.
+  5. Marcar as declarações.
+  6. Zenodo e DOI.

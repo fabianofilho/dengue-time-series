@@ -15,7 +15,7 @@ Artigo que compara o TimesFM 2.5 zero-shot com modelos treinados por cidade na p
 
 ### EM PROGRESSO (parado aqui, para retomar)
 - [ ] **Submissão ao PLOS ONE** (prazo 30/12/2026): manuscrito transferido, rascunho em "Incomplete Submissions" no sistema da revista. Falta o ok do Alexandre à versão de 29/11 e à ordem de autoria (e-mail de 29/11 sem resposta; cobrança em rascunho desde 11/12).
-  - **Como retomar:** `cd ~/Projetos/dengue-time-series && git fetch && tail -20 PROGRESS.md` (seção "Estado de 2026-12-12"), depois conferir a caixa de e-mail do PLOS ONE e do Alexandre.
+  - **Como retomar:** na raiz do repositório, `git fetch && tail -20 PROGRESS.md` (seção "Estado de 2026-12-12"), depois conferir a caixa de e-mail do PLOS ONE e do Alexandre.
 
 ### PROXIMOS PASSOS NA ORDEM
 - [ ] **Ok do Alexandre** à versão de 29/11 e à ordem de autoria: sem ele a carta não pode afirmar que todos os autores aprovaram. Fonte: PROGRESS.md, "Estado de 2026-12-12", passo 1.

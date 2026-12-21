@@ -249,6 +249,8 @@ def resolve_for_docx(tex: str, cites: dict[str, int], labels: dict[str, str]) ->
     # o pandoc escreve \cmidrule(lr){4-7} como texto dentro da celula ("4-7 (lr)8-10");
     # no Word a regra parcial nao faz falta
     tex = re.sub(r"\\cmidrule(\([^)]*\))?\{[^}]*\}", "", tex)
+    # e engole a linha \\multicolumn que vem depois de \\addlinespace[4pt]
+    tex = re.sub(r"\\addlinespace(\[[^\]]*\])?", "", tex)
     tex = re.sub(r"\\cite\{([^}]+)\}", cite, tex)
     tex = re.sub(r"\\ref\{([^}]+)\}", lambda m: labels[m.group(1)], tex)
     return tex

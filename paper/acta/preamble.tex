@@ -1,0 +1,21 @@
+% Preambulo da versao Acta Tropica (Elsevier). O corpo do texto NAO mora aqui: vem de
+% paper/plos/manuscript_src.tex, da Introduction ate a Conclusion, por scripts/build_acta.py.
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[nocompress]{cite}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lineno}
+\usepackage[table]{xcolor}
+\usepackage{array,booktabs,multirow,graphicx,setspace}
+\usepackage[labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=off]{caption}
+\renewcommand{\figurename}{Fig.}
+\bibliographystyle{plos2025}
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1.}
+\makeatother
+\raggedright
+\setlength{\parindent}{0.5cm}
+\doublespacing
+\begin{document}
+\linenumbers

@@ -1,0 +1,15 @@
+{
+  "title": "Zero-shot foundation model versus purpose-trained models for dengue forecasting in eight Brazilian state capitals: code, data and forecasts",
+  "description": "<p>Code, processed monthly dengue series, model forecasts, result files and the pre-specified decision rule for a rolling-origin benchmark of dengue forecasting in eight Brazilian state capitals, February 2010 to November 2024. The benchmark compares the zero-shot foundation model TimesFM 2.5 with six purpose-trained models and a seasonal naive baseline at a 12-month horizon. Case counts come from the InfoDengue public API.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "creators": [
+    {"name": "Barcellos Filho, Fabiano Novaes", "affiliation": "Universidade de São Paulo", "orcid": "0000-0002-1491-2700"},
+    {"name": "Feitosa Filho, José Trajano", "affiliation": "King's College London"},
+    {"name": "Falco, Wilson", "affiliation": "Faculdade de Medicina de Catanduva"},
+    {"name": "Chiavegatto Filho, Alexandre", "affiliation": "Universidade de São Paulo"}
+  ],
+  "keywords": ["dengue", "forecasting", "foundation model", "time series", "machine learning", "surveillance", "Brazil"]
+}

@@ -61,3 +61,9 @@ paper: paper-assets
 
 paper-clean:
 	rm -rf build/plos
+
+# Pacote da Acta Tropica (paper/acta), com o corpo do texto da mesma fonte.
+.PHONY: acta
+acta:
+	PYTHONPATH=src $(PYTHON) scripts/build_acta.py
+	$(PYTHON) scripts/check_acta.py

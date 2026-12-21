@@ -1,0 +1,5 @@
+- No model beat a seasonal naive dengue forecast in \V{v['n_cities']} Brazilian capitals
+- The decision rule was fixed before the comparison was run
+- A foundation model with no local training was comparable to city-trained ones
+- Accuracy metrics picked different best models in \V{v['n_cities'] - agree(v)} of \V{v['n_cities']} cities
+- No model anticipated the 2024 epidemic, and interval coverage fell that year

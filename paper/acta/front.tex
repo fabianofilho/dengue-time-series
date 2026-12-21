@@ -1,0 +1,20 @@
+\noindent\textbf{\Large Zero-shot foundation model versus purpose-trained models for dengue forecasting in eight Brazilian state capitals: A rolling-origin benchmark against a seasonal naive baseline}
+
+\noindent Fabiano Novaes Barcellos Filho\textsuperscript{a,*}, Jos\'e Trajano Feitosa Filho\textsuperscript{b}, Wilson Falco\textsuperscript{c}, Alexandre Chiavegatto Filho\textsuperscript{a}
+
+\noindent\textsuperscript{a} Laborat\'orio de Big Data e An\'alise Preditiva em Sa\'ude (LABDAPS), Faculdade de Sa\'ude P\'ublica, Universidade de S\~ao Paulo, Av. Dr. Arnaldo 715, 01246-904, S\~ao Paulo, SP, Brazil
+
+\noindent\textsuperscript{b} London Institute for Healthcare Engineering, King's College London, 100 Lambeth Palace Road, London SE1 7AR, United Kingdom
+
+\noindent\textsuperscript{c} Faculdade de Medicina de Catanduva, Rua dos Estudantes 225, 15809-144, Catanduva, SP, Brazil
+
+\noindent\textsuperscript{*} Corresponding author. E-mail: fabiano.filho@usp.br. ORCID: 0000-0002-1491-2700
+
+\section*{Abstract}
+
+Dengue forecasts support municipal planning, but operational models must be trained and maintained city by city. Foundation models forecast a new series without being trained on it, but whether they or locally trained models improve on repeating the previous year's dengue counts twelve months ahead in Brazilian municipalities remains unclear. We forecast monthly notified dengue cases twelve months ahead in \V{W[v['n_cities']]} Brazilian state capitals from \V{periodo(v)}, comparing the foundation model TimesFM 2.5, untrained locally, with \V{W[v['n_models'] - 1]} city-trained models and a seasonal naive forecast repeating the previous year's month, over \V{v['n_predictions_total']:,} rolling-origin forecasts. A decision rule fixed in advance required a paired bootstrap interval excluding zero and a Diebold-Mariano test rejecting at \V{v['baseline']['criterion']['min_horizontes']} or more of \V{v['baseline']['criterion']['n_horizontes']} horizons. No model beat the seasonal naive forecast in any city: the best model's mean absolute error relative to the naive forecast ranged from \V{v['baseline']['relmae_range'][0]} to \V{v['baseline']['relmae_range'][1]}, but the test rejected at no more than \V{v['baseline']['max_dm_horizons']} horizons. TimesFM had the lowest symmetric percentage error in \V{v['cities_ranked_first_by_model']['timesfm']} of \V{v['n_cities']} cities (mean \V{v['mean_smape_by_model']['timesfm']:.1f}\% against \V{v['mean_smape_by_model'][v['best_supervised_by_mean_smape']]:.1f}\% for the best trained model). In a post hoc exploratory analysis, trained models fitted on log counts approached TimesFM (mean relative error \V{v['exploratory_log']['mean_relmae']['catboost_log']:.3f} against \V{v['exploratory_log']['mean_relmae']['timesfm']:.3f}). Without local training, a foundation model forecast dengue about as accurately as the best city-trained models, but at twelve months none of the models was shown to improve on repeating last year's counts. Dengue forecasting studies should report a seasonal naive benchmark and a pre-specified rule.
+
+\noindent\textbf{Keywords:} dengue; forecasting; foundation model; machine learning; time series; surveillance; Brazil
+
+\clearpage
+
